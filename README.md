@@ -13,41 +13,64 @@ This project focuses on developing a recommendation engine that analyzes user be
 
 
 🚀 Features
+
 Recommend movies based on user preferences
+
 Content-based filtering using movie metadata
+
 Collaborative filtering based on user interactions (optional)
+
 Similarity score calculation for recommendations
+
 Easy-to-use interface for input and output
 
 
 🛠️ Technologies Used
+
 Python
+
 NumPy
+
 Pandas
+
 Scikit-learn
+
 Matplotlib / Seaborn (for visualization)
 
 
 📂 Dataset
+
 The dataset used contains movie details such as:
+
 Title
+
 Genre
+
 Cast
+
 Keywords
+
 Ratings
+
 
 (Example: TMDB / MovieLens dataset)
 
 
 ⚙️ How It Works
+
 Data preprocessing and cleaning
+
 Feature extraction (e.g., TF-IDF, Count Vectorization)
+
 Similarity computation (Cosine Similarity)
+
 Generating recommendations based on similarity scores
 
 
 📊 Example Output
+
 Input: "Inception"
+
 Output: List of similar recommended movies
 📌 Future Improvements
 Add hybrid recommendation system
